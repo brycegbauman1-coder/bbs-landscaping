@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BB's Landscaping | Garden Bed Weeding & Mulch Installation – Troy, MI</title>
+  <meta name="description" content="BB's Landscaping provides professional garden bed weeding and mulch installation for homeowners in Troy, Michigan and throughout Oakland County. Get a free quote today." />
+  <meta name="keywords" content="landscaping Troy MI, mulch installation Oakland County, garden bed weeding Troy Michigan, mulching service Troy, weed removal Oakland County, residential landscaping Troy, curb appeal landscaping Michigan, mulch near me Troy MI" />
+
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --green-dark:  #1a3d1f;
+      --green-mid:   #2d6a35;
+      --green-light: #4a9a55;
+      --cream:       #f5f0e8;
+      --white:       #ffffff;
+      --text-dark:   #1c2b1e;
+      --text-mid:    #4a5c4d;
+      --text-light:  #7a8c7c;
+      --border:      #d8e8da;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--white);
+      color: var(--text-dark);
+      line-height: 1.65;
+    }
+
+    img { display: block; max-width: 100%; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 200;
+      background: var(--green-dark);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 2.5rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+    }
+
+    .nav-logo img {
+      height: 54px;
+      width: auto;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    nav a {
+      color: #cde8cf;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--white); }
+
+    .nav-cta {
+      background: var(--green-light);
+      color: var(--white) !important;
+      padding: 0.5rem 1.2rem;
+      border-radius: 6px;
+      transition: background 0.2s !important;
+    }
+    .nav-cta:hover { background: #3a8045 !important; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--green-dark) 0%, #2a5530 60%, #3a7040 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 7rem 2rem 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('images/work1.jpg') center/cover no-repeat;
+      opacity: 0.18;
+    }
+
+    .hero-content { position: relative; z-index: 1; max-width: 800px; }
+
+    .hero-logo {
+      width: 130px;
+      margin: 0 auto 2rem;
+      filter: drop-shadow(0 4px 16px rgba(0,0,0,0.4));
+    }
+
+    .hero-tagline {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.25);
+      color: #b8e4bc;
+      padding: 0.35rem 1rem;
+      border-radius: 99px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero h1 span { color: #8de08f; }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: #c8e8ca;
+      max-width: 580px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--green-light);
+      color: var(--white);
+      padding: 1rem 2.5rem;
+      border-radius: 8px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 20px rgba(74,154,85,0.45);
+    }
+    .btn-primary:hover {
+      background: #3a8045;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(74,154,85,0.5);
+    }
+
+    .btn-outline {
+      display: inline-block;
+      border: 2px solid var(--green-mid);
+      color: var(--green-mid);
+      padding: 0.85rem 2rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .btn-outline:hover {
+      background: var(--green-mid);
+      color: var(--white);
+    }
+
+    .hero-sub {
+      margin-top: 1.2rem;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.55);
+    }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--cream);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--green-dark);
+    }
+
+    .trust-icon { font-size: 1.1rem; }
+
+    /* ── SECTION SHARED ── */
+    section { padding: 5rem 2rem; }
+
+    .section-inner { max-width: 1050px; margin: 0 auto; }
+
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--green-light);
+      margin-bottom: 0.6rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+      font-weight: 800;
+      color: var(--green-dark);
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .section-sub {
+      color: var(--text-mid);
+      max-width: 580px;
+      font-size: 1rem;
+    }
+
+    /* ── SERVICES ── */
+    #services { background: var(--white); }
+
+    .services-header { text-align: center; margin-bottom: 3rem; }
+    .services-header .section-sub { margin: 0 auto; }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .service-card {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 32px rgba(45,106,53,0.15);
+    }
+
+    .service-card-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .service-card-body { padding: 1.5rem; }
+
+    .service-card-icon { font-size: 2rem; margin-bottom: 0.6rem; }
+
+    .service-card h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      margin-bottom: 0.6rem;
+    }
+
+    .service-card p {
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      margin-bottom: 1rem;
+    }
+
+    .service-card ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .service-card ul li {
+      font-size: 0.88rem;
+      color: var(--text-mid);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .service-card ul li::before {
+      content: '✓';
+      color: var(--green-light);
+      font-weight: 700;
+    }
+
+    /* ── WORK GALLERY ── */
+    #gallery { background: var(--cream); }
+
+    .gallery-header { text-align: center; margin-bottom: 3rem; }
+    .gallery-header .section-sub { margin: 0 auto; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .gallery-item {
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .gallery-item:hover { transform: scale(1.02); }
+
+    .gallery-item img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    /* ── BEFORE/AFTER ── */
+    #transformations { background: var(--white); }
+
+    .transformations-header { text-align: center; margin-bottom: 3rem; }
+    .transformations-header .section-sub { margin: 0 auto; }
+
+    .ba-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 4rem;
+    }
+
+    .ba-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .ba-side { position: relative; }
+
+    .ba-label {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      z-index: 2;
+      padding: 0.3rem 0.9rem;
+      border-radius: 99px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .ba-label.before {
+      background: rgba(180,60,60,0.85);
+      color: #fff;
+    }
+
+    .ba-label.after {
+      background: rgba(45,106,53,0.9);
+      color: #fff;
+    }
+
+    .ba-side img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    }
+
+    .ba-caption {
+      grid-column: 1 / -1;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--green-mid);
+      font-weight: 700;
+      margin-top: 0.4rem;
+    }
+
+    /* ── ABOUT ── */
+    #about { background: var(--cream); }
+
+    .about-inner {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 4rem;
+      align-items: center;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .about-photo {
+      position: relative;
+    }
+
+    .about-photo img {
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.15);
+      object-fit: cover;
+    }
+
+    .about-badge {
+      position: absolute;
+      bottom: -1rem;
+      right: -1rem;
+      background: var(--green-mid);
+      color: var(--white);
+      padding: 0.8rem 1.2rem;
+      border-radius: 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      line-height: 1.4;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    }
+
+    .about-text .section-label { margin-bottom: 0.4rem; }
+
+    .about-text h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      color: var(--green-dark);
+      margin-bottom: 1.2rem;
+      line-height: 1.2;
+    }
+
+    .about-text p {
+      color: var(--text-mid);
+      margin-bottom: 1rem;
+      font-size: 0.97rem;
+    }
+
+    .about-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1.5rem;
+    }
+
+    .highlight-chip {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 0.4rem 0.9rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--green-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* ── SERVICE AREA ── */
+    #area { background: var(--green-dark); color: var(--white); }
+
+    .area-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    #area .section-label { color: #8de08f; }
+
+    #area .section-title { color: var(--white); }
+
+    #area .section-sub { color: #a8cca9; }
+
+    .area-cities {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+      margin-top: 1.5rem;
+    }
+
+    .city-item {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 8px;
+      padding: 0.6rem 1rem;
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: #c8e8ca;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .area-cta {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 16px;
+      padding: 2.5rem;
+    }
+
+    .area-cta h3 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 0.8rem;
+      color: var(--white);
+    }
+
+    .area-cta p {
+      font-size: 0.92rem;
+      color: #a8cca9;
+      margin-bottom: 1.5rem;
+    }
+
+    /* ── QUOTE/CONTACT ── */
+    #contact { background: var(--white); }
+
+    .contact-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .contact-inner .section-sub { margin: 0 auto 3rem; }
+
+    .contact-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .contact-card {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem 1.5rem;
+      text-decoration: none;
+      transition: border-color 0.2s, transform 0.2s;
+      display: block;
+    }
+    .contact-card:hover {
+      border-color: var(--green-light);
+      transform: translateY(-3px);
+    }
+
+    .contact-card-icon {
+      font-size: 2.2rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .contact-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 0.3rem;
+    }
+
+    .contact-card p {
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      margin-bottom: 0.3rem;
+    }
+
+    .contact-card .contact-value {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--green-mid);
+    }
+
+    .contact-note {
+      font-size: 0.9rem;
+      color: var(--text-light);
+    }
+
+    /* ── BIG CTA BANNER ── */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--green-mid), var(--green-dark));
+      padding: 4.5rem 2rem;
+      text-align: center;
+    }
+
+    .cta-banner h2 {
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 0.8rem;
+    }
+
+    .cta-banner p {
+      color: #b8e4bc;
+      font-size: 1rem;
+      max-width: 500px;
+      margin: 0 auto 2rem;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--green-dark);
+      color: #a0bca2;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    footer strong { color: #d0ecd2; }
+
+    footer p + p { margin-top: 0.4rem; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      nav ul { display: none; }
+      nav { padding: 0.75rem 1.2rem; }
+
+      .ba-pair {
+        grid-template-columns: 1fr;
+      }
+
+      .about-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .about-photo {
+        max-width: 320px;
+        margin: 0 auto;
+      }
+
+      .about-badge {
+        bottom: -0.5rem;
+        right: 0.5rem;
+      }
+
+      .area-inner {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 500px) {
+      section { padding: 3.5rem 1.2rem; }
+      .cta-banner { padding: 3rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════ NAV -->
+<nav>
+  <a href="#home" class="nav-logo">
+    <img src="images/logo.png" alt="BB's Landscaping Logo" />
+  </a>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Our Work</a></li>
+    <li><a href="#transformations">Transformations</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#area">Service Area</a></li>
+    <li><a href="#contact" class="nav-cta">Free Quote</a></li>
+  </ul>
+</nav>
+
+<!-- ═══════════════════════════════════════════ HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <img src="images/logo.png" alt="BB's Landscaping" class="hero-logo" />
+    <div class="hero-tagline">Troy, MI &nbsp;·&nbsp; Serving Oakland County</div>
+    <h1>Clean Beds. Fresh Mulch.<br /><span>Better Curb Appeal.</span></h1>
+    <p>Professional garden bed weeding and mulch installation for homeowners throughout Troy and Oakland County. Reliable, local, and detail-oriented — every time.</p>
+    <a href="#contact" class="btn-primary">Get Your Free Quote</a>
+    <p class="hero-sub">Call or text anytime &nbsp;·&nbsp; Fast response &nbsp;·&nbsp; No obligation</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item"><span class="trust-icon">📍</span> Based in Troy, MI</div>
+  <div class="trust-item"><span class="trust-icon">✅</span> Free Quotes</div>
+  <div class="trust-item"><span class="trust-icon">🌿</span> Weeding &amp; Mulch Specialists</div>
+  <div class="trust-item"><span class="trust-icon">🏡</span> Residential Homeowners Only</div>
+  <div class="trust-item"><span class="trust-icon">⭐</span> Local &amp; Trusted</div>
+</div>
+
+<!-- ═══════════════════════════════════════════ SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="services-header">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title">Two Services. One Goal — A Yard You're Proud Of.</h2>
+      <p class="section-sub">BB's Landscaping focuses exclusively on garden bed weeding and mulch installation so we can do both better than anyone else in Oakland County.</p>
+    </div>
+
+    <div class="service-grid">
+      <!-- Service 1 -->
+      <div class="service-card">
+        <img src="images/work1.jpg" alt="Garden bed weeding and cleanup service" class="service-card-img" />
+        <div class="service-card-body">
+          <div class="service-card-icon">🌱</div>
+          <h3>Garden Bed Weeding &amp; Cleanup</h3>
+          <p>Overgrown, weedy garden beds make an otherwise beautiful home look neglected. We hand-pull and remove weeds at the root so your beds stay clean longer, protecting your plants and restoring your curb appeal.</p>
+          <ul>
+            <li>Full hand-removal of weeds — root and all</li>
+            <li>Cleanup and debris removal</li>
+            <li>Bed edging and detailing</li>
+            <li>Protects your existing plants and shrubs</li>
+            <li>Prevents weed regrowth</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card">
+        <img src="images/work2.jpg" alt="Fresh mulch installation on residential property" class="service-card-img" />
+        <div class="service-card-body">
+          <div class="service-card-icon">🍂</div>
+          <h3>Mulch Installation</h3>
+          <p>Fresh mulch is one of the easiest ways to instantly transform the look of your landscaping. It makes beds look polished and finished while protecting your plants, retaining moisture, and suppressing future weed growth.</p>
+          <ul>
+            <li>Even, professional mulch spreading</li>
+            <li>Retains soil moisture for healthier plants</li>
+            <li>Suppresses weed growth naturally</li>
+            <li>Protects roots from temperature extremes</li>
+            <li>Dramatically improves curb appeal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ GALLERY (Our Work) -->
+<section id="gallery">
+  <div class="section-inner">
+    <div class="gallery-header">
+      <div class="section-label">Our Work</div>
+      <h2 class="section-title">Results That Speak for Themselves</h2>
+      <p class="section-sub">Every property we work on gets the same attention to detail — clean lines, thorough weeding, and an even finish that makes your home stand out.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="images/work1.jpg" alt="Professional mulch installation in garden bed with boxwood shrubs" />
+      </div>
+      <div class="gallery-item">
+        <img src="images/work2.jpg" alt="Clean mulch beds along front of brick home in Troy Michigan" />
+      </div>
+      <div class="gallery-item">
+        <img src="images/work3.jpg" alt="Fresh mulch installation on residential side yard" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ BEFORE & AFTER -->
+<section id="transformations">
+  <div class="section-inner">
+    <div class="transformations-header">
+      <div class="section-label">Transformations</div>
+      <h2 class="section-title">See the Difference We Make</h2>
+      <p class="section-sub">These are real homes, real results. A few hours of professional weeding and mulching can completely change how your property looks and feels.</p>
+    </div>
+
+    <div class="ba-grid">
+
+      <!-- Project 1 -->
+      <div>
+        <div class="ba-pair">
+          <div class="ba-side">
+            <span class="ba-label before">Before</span>
+            <img src="images/before1.jpg" alt="Overgrown weeds in garden bed along house before cleanup" />
+          </div>
+          <div class="ba-side">
+            <span class="ba-label after">After</span>
+            <img src="images/after1.jpg" alt="Clean mulched garden bed after professional weeding and mulch installation" />
+          </div>
+        </div>
+        <p class="ba-caption">Side bed weed removal &amp; fresh mulch installation — Troy, MI</p>
+      </div>
+
+      <!-- Project 2 -->
+      <div>
+        <div class="ba-pair">
+          <div class="ba-side">
+            <span class="ba-label before">Before</span>
+            <img src="images/before2.jpg" alt="Heavily overgrown weeds under deck before landscaping cleanup" />
+          </div>
+          <div class="ba-side">
+            <span class="ba-label after">After</span>
+            <img src="images/after2.jpg" alt="Clean mulch bed under deck after weed removal and mulch install" />
+          </div>
+        </div>
+        <p class="ba-caption">Under-deck bed complete cleanup &amp; mulch — West Bloomfield, MI</p>
+      </div>
+
+      <!-- Project 3 -->
+      <div>
+        <div class="ba-pair">
+          <div class="ba-side">
+            <span class="ba-label before">Before</span>
+            <img src="images/before3.jpg" alt="Front yard garden bed overgrown with weeds before professional weeding" />
+          </div>
+          <div class="ba-side">
+            <span class="ba-label after">After</span>
+            <img src="images/after3.jpg" alt="Front yard garden bed cleaned and mulched after BB's Landscaping service" />
+          </div>
+        </div>
+        <p class="ba-caption">Front bed full weed removal &amp; fresh mulch — Birmingham, MI</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ ABOUT -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-photo">
+      <img src="images/bryce.jpg" alt="Bryce Bauman, owner of BB's Landscaping in Troy Michigan" />
+      <div class="about-badge">
+        Owner &amp; Operator<br />Troy, Michigan
+      </div>
+    </div>
+
+    <div class="about-text">
+      <div class="section-label">About Me</div>
+      <h2>Hi, I'm Bryce — I Started BB's Landscaping to Serve My Community</h2>
+      <p>I grew up right here in Troy, Michigan and attended Troy High School, where I was captain of both the basketball and cross country teams. I know these neighborhoods and I know what homeowners here take pride in — a clean, well-kept yard.</p>
+      <p>I'm currently a sophomore at Michigan State University studying Supply Chain Management with an eye toward the consulting industry. Starting BB's Landscaping gave me the chance to build something real in the community I grew up in, and I take that seriously.</p>
+      <p>When you hire BB's Landscaping, you're not getting a faceless company. You're getting me — someone who shows up on time, works hard, and treats your property with respect. I take pride in doing the job right and won't leave until you're happy with the results.</p>
+
+      <div class="about-highlights">
+        <div class="highlight-chip">🏡 Troy, MI Native</div>
+        <div class="highlight-chip">🎓 Michigan State University</div>
+        <div class="highlight-chip">🏀 Team Captain — Basketball</div>
+        <div class="highlight-chip">🏃 Team Captain — Cross Country</div>
+        <div class="highlight-chip">📦 Supply Chain Management</div>
+        <div class="highlight-chip">💼 Future Consultant</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ SERVICE AREA -->
+<section id="area">
+  <div class="area-inner">
+    <div>
+      <div class="section-label">Service Area</div>
+      <h2 class="section-title">Serving Troy &amp; All of Oakland County</h2>
+      <p class="section-sub">BB's Landscaping is based in Troy, Michigan and proudly serves residential homeowners throughout Oakland County. I've completed projects across all of these communities — chances are I've already worked in your neighborhood.</p>
+
+      <div class="area-cities">
+        <div class="city-item">📍 Troy</div>
+        <div class="city-item">📍 Birmingham</div>
+        <div class="city-item">📍 Bloomfield Hills</div>
+        <div class="city-item">📍 Sterling Heights</div>
+        <div class="city-item">📍 Rochester Hills</div>
+        <div class="city-item">📍 Clarkston</div>
+        <div class="city-item">📍 Royal Oak</div>
+        <div class="city-item">📍 West Bloomfield</div>
+        <div class="city-item">📍 Shelby Township</div>
+        <div class="city-item">📍 Lake Orion</div>
+      </div>
+      <p style="margin-top:1.2rem; font-size:0.85rem; color:#8de08f; font-weight:600;">✅ Projects completed in all locations above</p>
+    </div>
+
+    <div class="area-cta">
+      <h3>Not sure if we serve your area?</h3>
+      <p>Reach out and ask — I'm happy to come take a look. Most of Oakland County is within range and I'm always looking to help more homeowners in the community.</p>
+      <a href="tel:2487209792" class="btn-primary" style="display:block; text-align:center; margin-bottom:0.8rem;">📞 Call or Text: (248) 720-9792</a>
+      <a href="mailto:brycegbauman1@gmail.com" class="btn-outline" style="display:block; text-align:center; border-color: rgba(255,255,255,0.4); color: #c8e8ca;">✉️ Send an Email</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ CONTACT / QUOTE -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="section-label">Get a Free Quote</div>
+    <h2 class="section-title">Ready for Clean Beds &amp; Fresh Mulch?</h2>
+    <p class="section-sub" style="margin: 0 auto 3rem;">Getting a free quote is easy — just reach out by phone, text, or email. I'll come take a look at your property, talk through what needs to be done, and give you a straightforward price. No pressure, no obligation.</p>
+
+    <div class="contact-cards">
+      <a href="tel:2487209792" class="contact-card">
+        <div class="contact-card-icon">📞</div>
+        <h3>Call or Text</h3>
+        <p>Fastest way to reach me</p>
+        <div class="contact-value">(248) 720-9792</div>
+      </a>
+
+      <a href="mailto:brycegbauman1@gmail.com" class="contact-card">
+        <div class="contact-card-icon">✉️</div>
+        <h3>Email</h3>
+        <p>I'll reply within 24 hours</p>
+        <div class="contact-value">brycegbauman1@gmail.com</div>
+      </a>
+
+      <div class="contact-card" style="cursor:default;">
+        <div class="contact-card-icon">📍</div>
+        <h3>Location</h3>
+        <p>Based in</p>
+        <div class="contact-value">Troy, Michigan</div>
+      </div>
+    </div>
+
+    <p class="contact-note">Call, text, or email anytime. I personally respond to every message. Free quotes with no pressure — ever.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════ BIG CTA -->
+<div class="cta-banner">
+  <h2>Your Yard Deserves Better — Let's Fix It.</h2>
+  <p>One call or text is all it takes to get a free quote and get your landscaping beds looking their best.</p>
+  <a href="tel:2487209792" class="btn-primary" style="margin-right:1rem;">📞 (248) 720-9792</a>
+  <a href="mailto:brycegbauman1@gmail.com" class="btn-primary" style="background:rgba(255,255,255,0.15); box-shadow:none;">✉️ Email Us</a>
+</div>
+
+<!-- ═══════════════════════════════════════════ FOOTER -->
+<footer>
+  <p><strong>BB's Landscaping</strong> — Troy, Michigan</p>
+  <p>Garden Bed Weeding &amp; Mulch Installation &nbsp;·&nbsp; Serving Oakland County</p>
+  <p style="margin-top:0.8rem;">
+    <a href="tel:2487209792" style="color:#8de08f; text-decoration:none;">(248) 720-9792</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:brycegbauman1@gmail.com" style="color:#8de08f; text-decoration:none;">brycegbauman1@gmail.com</a>
+  </p>
+  <p style="margin-top:1rem; font-size:0.78rem; opacity:0.5;">
+    Keywords: landscaping Troy MI · mulch installation Oakland County · garden bed weeding Troy Michigan · residential landscaping near me · curb appeal landscaping Michigan
+  </p>
+</footer>
+
+</body>
+</html>
